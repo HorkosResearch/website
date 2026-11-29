@@ -5,8 +5,8 @@ The one-page site for Horkos Research: plain HTML and CSS, no build step, no Jav
 | File | What it is |
 | --- | --- |
 | `index.html` | The page |
-| `styles.css` | All styles (light and dark mode) |
-| `favicon.svg` | Text-only "H" favicon |
+| `styles.css` | All styles |
+| `favicon.svg` | Reticle favicon |
 | `vercel.json` | Security headers (strict CSP, no framing, no referrer) |
 | `.well-known/security.txt` | Vulnerability-report contact ([RFC 9116](https://www.rfc-editor.org/rfc/rfc9116)) |
 
