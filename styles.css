@@ -1,0 +1,260 @@
+/* Horkos Research — one-page site. System fonts only: no third-party requests. */
+
+:root {
+  --paper: #F7F8FA;
+  --ink: #1B2333;
+  --ink-2: #566074;
+  --blue: #2340A8;
+  --rule: #DCE0E7;
+
+  --serif: Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --measure: 40rem;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #11151D;
+    --ink: #E4E7EE;
+    --ink-2: #A3ABBB;
+    --blue: #9DB0FF;
+    --rule: #2A3140;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.65;
+}
+
+.wrap {
+  max-width: var(--measure);
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* Links and focus */
+
+a {
+  color: var(--blue);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+}
+
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 0.75rem;
+  z-index: 1;
+  padding: 0.5rem 0.75rem;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus { transform: none; }
+
+/* Header */
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding-block: 1.25rem;
+}
+
+.wordmark {
+  color: var(--ink);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  letter-spacing: 0.005em;
+  text-decoration: none;
+}
+
+.wordmark span {
+  color: var(--ink-2);
+  font-weight: 400;
+}
+
+.site-header nav ul {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+}
+
+.site-header nav a {
+  display: inline-block;
+  padding-block: 0.375rem;
+  color: var(--ink-2);
+  text-decoration: none;
+}
+
+.site-header nav a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* Sections */
+
+main > section + section { margin-top: 4.5rem; }
+
+h1, h2, h3 {
+  font-weight: 700;
+  text-wrap: balance;
+}
+
+h2 {
+  margin: 0 0 1.5rem;
+  font-size: 1.5rem;
+  line-height: 1.25;
+}
+
+h3 {
+  margin: 0 0 0.375rem;
+  font-size: 1.1875rem;
+  line-height: 1.35;
+}
+
+/* Intro: the one bold moment */
+
+.intro { padding-top: clamp(2.5rem, 9vw, 6rem); }
+
+.intro h1 {
+  margin: 0 0 1.75rem;
+  font-size: clamp(2.125rem, 1.35rem + 3.6vw, 3.375rem);
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+}
+
+.intro abbr {
+  text-decoration: none;
+  cursor: help;
+}
+
+.mission {
+  margin: 0 0 1rem;
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  line-height: 1.45;
+}
+
+.name-note {
+  margin: 0;
+  color: var(--ink-2);
+  font-style: italic;
+}
+
+/* Research */
+
+.project {
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--rule);
+}
+
+.project-active { border-left-color: var(--blue); }
+
+.project + .project { margin-top: 2.25rem; }
+
+.project p { margin: 0 0 1rem; }
+
+/* Label/value pairs (status, contact) */
+
+.facts {
+  display: grid;
+  gap: 0.25rem;
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.facts div {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.facts dt { color: var(--ink-2); }
+
+.facts dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.contact {
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+.contact dd {
+  font-family: var(--serif);
+  font-size: 1.125rem;
+}
+
+@media (max-width: 30rem) {
+  .contact { gap: 1rem; }
+
+  .contact div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+
+/* Principles */
+
+.principles {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+
+.principles li + li { margin-top: 0.75rem; }
+
+/* Footer */
+
+.site-footer { margin-top: 6rem; }
+
+.site-footer .wrap { padding-bottom: 3rem; }
+
+.site-footer p {
+  margin: 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+  color: var(--ink-2);
+  font-family: var(--sans);
+  font-size: 0.875rem;
+}
