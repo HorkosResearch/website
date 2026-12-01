@@ -52,6 +52,14 @@ Vercel deploys this repo as a static site: framework preset "Other", no build co
 - [ ] Switch `og:image`, `twitter:image`, `feed.xml`, `sitemap.xml`, `robots.txt` and the "How to cite" URLs to the new domain.
 - [ ] Add `Canonical: https://horkosresearch.com/.well-known/security.txt` to `security.txt` and update its `Policy:` URL.
 
+## Open items (hidden from the site until filled)
+
+- [ ] `crawler.html`: User-Agent strings for the MCP study and the slopsquatting watch.
+- [ ] Each project page, "Code and data": add the code and data licence names.
+- [ ] Each project page: add a "Related work" section with links to prior research.
+- [ ] `research/mcp-ecosystem.html`: link `github.com/horkosresearch/mcp-longitudinal` once it is public.
+- [ ] `research/agent-card-watch.html`: link `github.com/horkosresearch/agent-card-watch` once it is public.
+
 ## Reminders
 
 - `security.txt` expires **2027-11-28**. Push the `Expires` date forward before then.
