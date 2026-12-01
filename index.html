@@ -5,14 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Horkos Research</title>
   <meta name="description" content="Independent research on AI agent and MCP security.">
+  <meta name="author" content="Horkos Research">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#17181A">
+  <!-- TODO(domain): add <link rel="canonical"> and og:url when horkosresearch.com is live. Current URL: https://horkosresearch.vercel.app/ -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Horkos Research">
   <meta property="og:title" content="Horkos Research">
   <meta property="og:description" content="Independent research on AI agent and MCP security.">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://horkosresearch.vercel.app/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Horkos Research wordmark">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Horkos Research">
+  <meta name="twitter:description" content="Independent research on AI agent and MCP security.">
+  <meta name="twitter:image" content="https://horkosresearch.vercel.app/og.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="Horkos Research updates" href="/feed.xml">
   <link rel="preload" href="/fonts/martian-mono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
@@ -22,11 +32,12 @@
   <header class="topbar">
     <div class="frame topbar-inner">
       <a class="wordmark" href="/">Horkos Research</a>
-      <nav aria-label="Sections">
+      <nav aria-label="Main">
         <ul>
-          <li><a href="#research">Research</a></li>
-          <li><a href="#principles">Principles</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="/#research">Research</a></li>
+          <li><a href="/ethics">Ethics</a></li>
+          <li><a href="/updates">Updates</a></li>
+          <li><a href="/#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -48,77 +59,89 @@
           <p class="row-label">Mission</p>
           <div class="row-body">
             <p class="mission">Horkos measures whether AI systems are as safe as their builders claim.</p>
+            <p class="note">Named after the Greek spirit of oaths: when Horkos says a system is safe, that statement holds.</p>
+          </div>
+        </div>
+
+        <div class="row">
+          <p class="row-label">Method</p>
+          <div class="row-body">
+            <p class="note">We run long-term measurement studies: every week, automated pipelines record the state of an AI ecosystem, so we can see not just how many problems exist, but whether they get fixed.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="research" class="block" aria-labelledby="research-title">
+    <section class="block" id="research-section" aria-labelledby="research">
       <div class="frame">
-        <h2 id="research-title">Research</h2>
-
-        <article class="spec" aria-labelledby="study-title">
-          <h3 id="study-title">MCP ecosystem security study</h3>
-          <p class="spec-lead">A year of observation shows more than how many problems exist. It shows whether they get fixed, how long that takes, and whether reporting them makes a difference.</p>
-          <dl>
-            <div><dt>Type</dt><dd>Year-long longitudinal study</dd></div>
-            <div><dt>Scope</dt><dd>Security in the public MCP server ecosystem</dd></div>
-            <div>
-              <dt>Measures</dt>
-              <dd>
-                <ul class="measures">
-                  <li>Leaked credentials</li>
-                  <li>How long fixes take</li>
-                  <li>Whether disclosure helps</li>
-                </ul>
-              </dd>
-            </div>
-            <div><dt>Status</dt><dd><span class="led" aria-hidden="true"></span>Data collection under way since September 2026</dd></div>
-            <div><dt>Findings</dt><dd>Coming in 2027</dd></div>
-          </dl>
-        </article>
-
-        <article class="spec" aria-labelledby="benchmark-title">
-          <h3 id="benchmark-title">Prompt-injection benchmark</h3>
-          <p class="spec-lead">Tool-using models read web pages, files and tool output that anyone can write. Prompt injection hides instructions in that content to turn the model against its user. The benchmark will be open, so anyone can run it and check the results.</p>
-          <dl>
-            <div><dt>Type</dt><dd>Open prompt-injection benchmark</dd></div>
-            <div><dt>For</dt><dd>Tool-using AI models</dd></div>
-            <div><dt>Status</dt><dd>In progress</dd></div>
-          </dl>
-        </article>
+        <h2 id="research">Research</h2>
+        <div class="pillars">
+          <section class="pillar" aria-labelledby="pillar-0">
+            <h3 id="pillar-0">The tools agents use</h3>
+            <ul>
+            <li>
+              <h4><a href="/research/mcp-ecosystem">MCP ecosystem security study</a></h4>
+              <p class="status"><span class="status-label">Status</span> <span class="led" aria-hidden="true"></span>Collecting data</p>
+              <p>Year-long study of security in the public MCP server ecosystem.</p>
+            </li>
+            <li>
+              <h4><a href="/research/slopsquatting-watch">Slopsquatting watch</a></h4>
+              <p class="status"><span class="status-label">Status</span> Built, launching soon</p>
+              <p>Weekly watch for AI-hallucinated package names being registered on PyPI and npm.</p>
+            </li>
+            <li>
+              <h4><a href="/research/agent-card-watch">Agent card watch</a></h4>
+              <p class="status"><span class="status-label">Status</span> Built, launching soon</p>
+              <p>Weekly study of the public files AI agents publish to describe themselves.</p>
+            </li>
+            </ul>
+          </section>
+          <section class="pillar" aria-labelledby="pillar-1">
+            <h3 id="pillar-1">How models behave under attack</h3>
+            <ul>
+            <li>
+              <h4><a href="/research/prompt-injection-benchmark">Prompt-injection benchmark</a></h4>
+              <p class="status"><span class="status-label">Status</span> In development</p>
+              <p>How often tool-using models follow instructions hidden in tool outputs.</p>
+            </li>
+            </ul>
+          </section>
+          <section class="pillar" aria-labelledby="pillar-2">
+            <h3 id="pillar-2">The models themselves</h3>
+            <ul>
+            <li>
+              <h4><a href="/research/model-supply-chain">AI model supply chain study</a></h4>
+              <p class="status"><span class="status-label">Status</span> In development</p>
+              <p>Long-term tracking of the safety of model files on public hubs.</p>
+            </li>
+            </ul>
+          </section>
+        </div>
       </div>
     </section>
 
-    <section id="principles" class="block" aria-labelledby="principles-title">
+    <section class="block" aria-labelledby="principles">
       <div class="frame">
-        <h2 id="principles-title">Principles</h2>
+        <h2 id="principles">Principles</h2>
         <ul class="principles">
           <li><strong>Findings never change based on who pays.</strong><span>Who funds the work has no say in what the results are or how they are reported.</span></li>
           <li><strong>Evidence over claims.</strong><span>A system is judged by what can be measured, not by what its builders say about it.</span></li>
           <li><strong>Honest about limits.</strong><span>Every finding says what it does not cover and where it could be wrong.</span></li>
           <li><strong>Responsible disclosure.</strong><span>Maintainers hear about a security problem before the public does, with time to fix it.</span></li>
+          <li><strong>We never use what we find.</strong><span>Credentials found in the wild are never used, hallucinated package names are never registered, and untrusted models and code are never run.</span></li>
         </ul>
       </div>
     </section>
 
-    <section id="name" class="block" aria-labelledby="name-title">
+    <section class="block" aria-labelledby="contact">
       <div class="frame">
-        <h2 id="name-title">The name</h2>
-        <div class="name-body">
-          <p class="name-lead">Named after the Greek spirit of oaths: when Horkos says a system is safe, that statement holds.</p>
-          <p>In Greek myth, Horkos is the personification of oaths. Hesiod&rsquo;s <cite>Theogony</cite> names him as a child of Eris and says he brings the most trouble to anyone who knowingly swears a false oath.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="block" aria-labelledby="contact-title">
-      <div class="frame">
-        <h2 id="contact-title">Contact</h2>
+        <h2 id="contact">Contact</h2>
         <p class="spec-lead">For questions about the research, or to report a security issue.</p>
-        <dl class="contact">
+        <dl class="facts facts-large">
           <div><dt>Email</dt><dd><a href="mailto:researchhorkos@gmail.com">researchhorkos@gmail.com</a></dd></div>
           <div><dt>GitHub</dt><dd><a href="https://github.com/horkosresearch">github.com/horkosresearch</a></dd></div>
+          <div><dt>Security</dt><dd><a href="/.well-known/security.txt">security.txt</a></dd></div>
+          <div><dt>Ethics</dt><dd><a href="/ethics">Ethics and disclosure</a></dd></div>
         </dl>
       </div>
     </section>
@@ -126,8 +149,12 @@
 
   <footer class="footer">
     <div class="frame footer-inner">
-      <p>&copy; 2026 Horkos Research</p>
-      <a href="/.well-known/security.txt">security.txt</a>
+      <p>&copy; 2026 Horkos Research. Horkos Research is an independent research lab.</p>
+      <ul>
+        <li><a href="/crawler">Crawler and opt-out</a></li>
+        <li><a href="/.well-known/security.txt">security.txt</a></li>
+        <li><a href="/feed.xml">RSS</a></li>
+      </ul>
     </div>
   </footer>
 </body>

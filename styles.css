@@ -122,6 +122,12 @@ a:hover { color: var(--signal); }
 
 .topbar nav a:hover { color: var(--signal); }
 
+.topbar nav a[aria-current="page"] {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--signal);
+}
+
 /* ---------- Hero ---------- */
 
 .hero { padding-block: clamp(2rem, 5vw, 3.5rem) clamp(3.5rem, 8vw, 6rem); }
@@ -225,6 +231,8 @@ a:hover { color: var(--signal); }
 
 /* ---------- Label / body rows ---------- */
 
+.row + .row { margin-top: 1.5rem; }
+
 .row {
   display: grid;
   grid-template-columns: var(--label) minmax(0, 1fr);
@@ -234,7 +242,7 @@ a:hover { color: var(--signal); }
 .row-label,
 .block h2,
 .spec dt,
-.contact dt {
+.facts dt {
   color: var(--muted);
   font-size: 0.75rem;
   font-stretch: 100%;
@@ -295,13 +303,13 @@ a:hover { color: var(--signal); }
 }
 
 .spec dl,
-.contact {
+.facts {
   margin: 0;
   border-top: 1px solid var(--rule-strong);
 }
 
 .spec dl > div,
-.contact > div {
+.facts > div {
   display: grid;
   grid-template-columns: 7.5rem minmax(0, 1fr);
   gap: 1rem;
@@ -310,10 +318,10 @@ a:hover { color: var(--signal); }
 }
 
 .spec dt,
-.contact dt { padding-top: 0.15rem; }
+.facts dt { padding-top: 0.15rem; }
 
 .spec dd,
-.contact dd {
+.facts dd {
   margin: 0;
   overflow-wrap: anywhere;
 }
@@ -365,7 +373,7 @@ a:hover { color: var(--signal); }
 
 .principles li:first-child { border-top: 1px solid var(--rule-strong); }
 
-/* Lead paragraphs and the name */
+/* Lead paragraphs */
 
 .spec-lead {
   max-width: 40em;
@@ -373,33 +381,163 @@ a:hover { color: var(--signal); }
   color: var(--text-2);
 }
 
-.name-body p {
-  max-width: 40em;
-  margin: 0 0 1rem;
-  color: var(--text-2);
-}
+/* Large facts (home contact) */
 
-.name-body .name-lead {
-  max-width: 26em;
-  margin-bottom: 1.5rem;
-  color: var(--text);
-  font-size: clamp(1.25rem, 0.9rem + 1.5vw, 2rem);
-  font-stretch: 112.5%;
-  font-weight: 500;
-  line-height: 1.2;
-  letter-spacing: -0.04em;
-  text-wrap: balance;
-}
-
-.name-body cite { font-style: italic; }
-
-/* Contact */
-
-.contact dd {
+.facts-large dd {
   font-size: clamp(1rem, 0.85rem + 0.6vw, 1.25rem);
   font-stretch: 100%;
   font-weight: 400;
   line-height: 1.4;
+}
+
+/* ---------- Home: research areas ---------- */
+
+.pillars {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.pillar {
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule-strong);
+}
+
+.pillar h3 {
+  margin: 0 0 1.25rem;
+  color: var(--signal);
+  font-size: 0.8125rem;
+  font-stretch: 100%;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.pillar ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pillar li + li {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.pillar h4 {
+  margin: 0 0 0.5rem;
+  font-size: 1.125rem;
+  font-stretch: 112.5%;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.pillar h4 a { text-decoration-color: var(--rule-strong); }
+
+.pillar h4 a:hover { text-decoration-color: var(--signal); }
+
+.pillar p {
+  margin: 0;
+  color: var(--text-2);
+}
+
+.pillar .status {
+  margin-bottom: 0.5rem;
+  color: var(--text);
+  font-size: 0.8125rem;
+}
+
+.status-label {
+  margin-right: 0.5rem;
+  color: var(--muted);
+}
+
+/* ---------- Inner pages ---------- */
+
+.page-head {
+  padding-block: clamp(2.5rem, 7vw, 5rem) clamp(2.5rem, 6vw, 4rem);
+}
+
+.crumbs {
+  margin: 0 0 1.25rem;
+  color: var(--muted);
+  font-size: 0.8125rem;
+}
+
+.crumbs a { color: var(--text-2); }
+
+.page-head h1 {
+  max-width: 20em;
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.875rem, 1rem + 3.4vw, 3.5rem);
+  font-stretch: 112.5%;
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.page-lead {
+  max-width: 34em;
+  margin: 0 0 2rem;
+  font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.3125rem);
+  font-stretch: 100%;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.page-head .facts { max-width: 46rem; }
+
+.prose { max-width: 44em; }
+
+.prose p,
+p.prose { margin: 0 0 1rem; }
+
+.prose > :last-child { margin-bottom: 0; }
+
+.list {
+  max-width: 44em;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.list li + li { margin-top: 0.625rem; }
+
+.list li::before {
+  content: "";
+  position: absolute;
+  top: 0.85em;
+  left: 0;
+  width: 0.625rem;
+  height: 1px;
+  background: var(--signal);
+}
+
+.cite {
+  max-width: 100%;
+  margin: 0;
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+  border: 1px solid var(--rule-strong);
+  background: var(--panel);
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+code {
+  font-family: var(--mono);
+  font-stretch: 100%;
+  color: var(--signal);
 }
 
 /* ---------- Footer ---------- */
@@ -420,6 +558,15 @@ a:hover { color: var(--signal); }
 
 .footer p { margin: 0; }
 
+.footer ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 .footer a {
   color: var(--muted);
   text-decoration: none;
@@ -428,6 +575,10 @@ a:hover { color: var(--signal); }
 .footer a:hover { color: var(--signal); }
 
 /* ---------- Small screens ---------- */
+
+@media (max-width: 60rem) {
+  .pillars { grid-template-columns: minmax(0, 1fr); }
+}
 
 @media (max-width: 48rem) {
   .row,
@@ -441,7 +592,7 @@ a:hover { color: var(--signal); }
 
 @media (max-width: 30rem) {
   .spec dl > div,
-  .contact > div {
+  .facts > div {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.125rem;
   }

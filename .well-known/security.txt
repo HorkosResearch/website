@@ -1,3 +1,4 @@
 Contact: mailto:researchhorkos@gmail.com
 Expires: 2027-11-28T00:00:00.000Z
+Policy: https://horkosresearch.vercel.app/ethics
 Preferred-Languages: en

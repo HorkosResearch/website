@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MCP ecosystem security study | Horkos Research</title>
+  <meta name="description" content="A year-long longitudinal study of security in the public MCP server ecosystem: leaked credentials, how fast they get fixed, and whether disclosure helps.">
+  <meta name="author" content="Horkos Research">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#17181A">
+  <!-- TODO(domain): add <link rel="canonical"> and og:url when horkosresearch.com is live. Current URL: https://horkosresearch.vercel.app/research/mcp-ecosystem -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Horkos Research">
+  <meta property="og:title" content="MCP ecosystem security study | Horkos Research">
+  <meta property="og:description" content="A year-long longitudinal study of security in the public MCP server ecosystem: leaked credentials, how fast they get fixed, and whether disclosure helps.">
+  <meta property="og:image" content="https://horkosresearch.vercel.app/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Horkos Research wordmark">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MCP ecosystem security study | Horkos Research">
+  <meta name="twitter:description" content="A year-long longitudinal study of security in the public MCP server ecosystem: leaked credentials, how fast they get fixed, and whether disclosure helps.">
+  <meta name="twitter:image" content="https://horkosresearch.vercel.app/og.png">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="Horkos Research updates" href="/feed.xml">
+  <link rel="preload" href="/fonts/martian-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="wordmark" href="/">Horkos Research</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="/#research" aria-current="page">Research</a></li>
+          <li><a href="/ethics">Ethics</a></li>
+          <li><a href="/updates">Updates</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head" aria-labelledby="page-title">
+      <div class="frame">
+        <p class="crumbs"><a href="/#research">Research</a> <span aria-hidden="true">/</span> The tools agents use</p>
+        <h1 id="page-title">MCP ecosystem security study</h1>
+        <p class="page-lead">Year-long study of security in the public MCP server ecosystem.</p>
+        <dl class="facts">
+          <div><dt>Status</dt><dd><span class="led" aria-hidden="true"></span>Collecting data</dd></div>
+          <div><dt>Research area</dt><dd>The tools agents use</dd></div>
+          <div><dt>Collecting since</dt><dd>September 2026</dd></div>
+          <div><dt>Findings</dt><dd>2027</dd></div>
+          <div><dt>Last updated</dt><dd><time datetime="2026-12-01">2026-12-01</time></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="measures">
+      <div class="frame">
+        <h2 id="measures">What it measures</h2>
+        <ul class="list">
+          <li>Leaked credentials in server source code.</li>
+          <li>Whether they get fixed, and how fast.</li>
+          <li>Whether disclosure helps.</li>
+          <li><em>Being added:</em> whether servers publish a way to report security problems (a SECURITY.md file or a security contact).</li>
+          <li><em>Being added:</em> repo-jacking exposure. These are registry entries that point at GitHub accounts that no longer exist, which someone else could re-register and use to serve their own code.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="why">
+      <div class="frame">
+        <h2 id="why">Why it matters</h2>
+        <p class="prose">A single snapshot shows how many problems exist. Only repeated measurement shows whether they get fixed, and whether reporting them makes a difference.</p>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="method">
+      <div class="frame">
+        <h2 id="method">Method</h2>
+        <p class="prose">Every week, an automated pipeline snapshots every server in the official MCP Registry and records the measurements above. The study runs for a year.</p>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="ethics">
+      <div class="frame">
+        <h2 id="ethics">Ethics</h2>
+        <div class="prose">
+          <p>Credentials we find are never used. Findings go privately to maintainers first, and we publish aggregate numbers, never a list of affected servers.</p>
+          <p><a href="/ethics">Read our ethics and disclosure policy</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="status">
+      <div class="frame">
+        <h2 id="status">Status</h2>
+        <p class="prose">Data collection has been under way since September 2026. No findings have been published yet; they are due in 2027, after responsible disclosure.</p>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="code">
+      <div class="frame">
+        <h2 id="code">Code and data</h2>
+        <div class="prose">
+        <!-- CHECK: link https://github.com/horkosresearch/mcp-longitudinal here once the repository is public. -->
+        <p>The repository is not public yet.</p>
+          <p>Code and data licences are listed in each repository. Code licence: [TBD]. Data licence: [TBD].</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="cite">
+      <div class="frame">
+        <h2 id="cite">How to cite</h2>
+        <pre class="cite">Horkos Research (2026). MCP ecosystem security study. https://horkosresearch.vercel.app/research/mcp-ecosystem</pre>
+      </div>
+    </section>
+
+    <section class="block" aria-labelledby="related">
+      <div class="frame">
+        <h2 id="related">Related work</h2>
+        <ul class="list">
+          <li>[TBD] Links to prior research this project builds on.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="frame footer-inner">
+      <p>&copy; 2026 Horkos Research. Horkos Research is an independent research lab.</p>
+      <ul>
+        <li><a href="/crawler">Crawler and opt-out</a></li>
+        <li><a href="/.well-known/security.txt">security.txt</a></li>
+        <li><a href="/feed.xml">RSS</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
