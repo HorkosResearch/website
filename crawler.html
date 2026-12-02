@@ -6,8 +6,9 @@
   <title>Crawler information and opt-out | Horkos Research</title>
   <meta name="description" content="What Horkos Research's automated tools fetch, how often, how they identify themselves, and how to opt out.">
   <meta name="author" content="Horkos Research">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#17181A">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1320" media="(prefers-color-scheme: dark)">
   <!-- TODO(domain): add <link rel="canonical"> and og:url when horkosresearch.com is live. Current URL: https://horkosresearch.vercel.app/crawler -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Horkos Research">
@@ -23,15 +24,16 @@
   <meta name="twitter:image" content="https://horkosresearch.vercel.app/og.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="Horkos Research updates" href="/feed.xml">
-  <link rel="preload" href="/fonts/martian-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="topbar">
-    <div class="frame topbar-inner">
-      <a class="wordmark" href="/">Horkos Research</a>
+    <div class="wrap">
+      <a class="wordmark" href="/"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3.5" y="1.5" width="2.5" height="10"/><rect x="10" y="1.5" width="2.5" height="10"/><rect x="6" y="5.5" width="4" height="2"/><rect x="1" y="13" width="14" height="1.5"/></svg>Horkos Research</a>
       <nav aria-label="Main">
         <ul>
           <li><a href="/#research">Research</a></li>
@@ -44,60 +46,72 @@
   </header>
 
   <main id="main">
-    <section class="page-head" aria-labelledby="page-title">
-      <div class="frame">
-        <h1 id="page-title">Crawler information and opt-out</h1>
-        <p class="page-lead">What our automated tools fetch, how often, and how to opt out.</p>
+    <article aria-labelledby="page-title">
+    <header class="article-head">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h1 class="title" id="page-title">Crawler information and opt-out</h1>
+          <p class="lede">What our automated tools fetch, how often, and how to opt out.</p>
+        </div>
       </div>
-    </section>
+    </header>
 
-    <section class="block" aria-labelledby="agent-card-watch">
-      <div class="frame">
-        <h2 id="agent-card-watch">Agent card watch</h2>
-        <dl class="facts">
-          <div><dt>Fetches</dt><dd>Public A2A Agent Card files, plus robots.txt</dd></div>
-          <div><dt>From</dt><dd>Public agent directories that allow it</dd></div>
-          <div><dt>How often</dt><dd>At most once a week per site</dd></div>
-          <div><dt>User-Agent</dt><dd><code>agent-card-watch/1.0</code>, with researchhorkos@gmail.com as the contact</dd></div>
-          <div><dt>robots.txt</dt><dd>Respected</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="other-tools">
-      <div class="frame">
-        <h2 id="other-tools">Other studies</h2>
-        <dl class="facts">
-          <div><dt>MCP study</dt><dd>Reads the official MCP Registry and server source code, weekly.</dd></div>
-          <div><dt>Slopsquatting</dt><dd>Reads PyPI and npm registry metadata, weekly.</dd></div>
-        </dl>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="opt-out">
-      <div class="frame">
-        <h2 id="opt-out">Opt out</h2>
-        <div class="prose">
-          <p>Any of these works. Opt-outs take effect within 7 days.</p>
-          <ul class="list">
-            <li>Email <a href="mailto:researchhorkos@gmail.com">researchhorkos@gmail.com</a>.</li>
-            <li>Open an issue on the project&rsquo;s repository.</li>
-            <li>Disallow <code>agent-card-watch</code> in your robots.txt:</li>
-          </ul>
-          <pre class="cite">User-agent: agent-card-watch
-Disallow: /</pre>
+    <section class="article-sec" aria-labelledby="agent-card-watch">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="agent-card-watch"><span class="sec">&sect;1</span> Agent card watch</h2>
+          <dl class="datasheet">
+            <div><dt>Fetches</dt><dd>Public A2A Agent Card files, plus robots.txt</dd></div>
+            <div><dt>From</dt><dd>Public agent directories that allow it</dd></div>
+            <div><dt>How often</dt><dd>At most once a week per site</dd></div>
+            <div><dt>User-Agent</dt><dd><code>agent-card-watch/1.0</code>, with researchhorkos@gmail.com as the contact</dd></div>
+            <div><dt>robots.txt</dt><dd>Respected</dd></div>
+          </dl>
         </div>
       </div>
     </section>
+
+    <section class="article-sec" aria-labelledby="other-tools">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="other-tools"><span class="sec">&sect;2</span> Other studies</h2>
+          <dl class="datasheet">
+            <div><dt>MCP study</dt><dd>Reads the official MCP Registry and server source code, weekly.</dd></div>
+            <div><dt>Slopsquat</dt><dd>Reads PyPI and npm registry metadata, weekly.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="article-sec" aria-labelledby="opt-out">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="opt-out"><span class="sec">&sect;3</span> Opt out</h2>
+          <div class="prose">
+            <p>Any of these works. Opt-outs take effect within 7&nbsp;days.</p>
+            <ul class="list">
+              <li>Email <a href="mailto:researchhorkos@gmail.com">researchhorkos@gmail.com</a>.</li>
+              <li>Open an issue on the project&rsquo;s repository.</li>
+              <li>Disallow <code>agent-card-watch</code> in your robots.txt:</li>
+            </ul>
+            <pre class="cite">User-agent: agent-card-watch
+Disallow: /</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+    </article>
   </main>
 
   <footer class="footer">
-    <div class="frame footer-inner">
-      <p>&copy; 2026 Horkos Research. Horkos Research is an independent research lab.</p>
-      <ul>
+    <div class="wrap">
+      <p class="f-lab">&copy; 2026 Horkos Research, an independent research lab.<br>Last updated <time datetime="2026-12-01">2026-12-01</time></p>
+      <ul class="f-links">
+        <li><a href="/ethics">Ethics</a></li>
         <li><a href="/crawler">Crawler and opt-out</a></li>
         <li><a href="/.well-known/security.txt">security.txt</a></li>
         <li><a href="/feed.xml">RSS</a></li>
+        <li><a href="https://github.com/horkosresearch">GitHub</a></li>
       </ul>
     </div>
   </footer>

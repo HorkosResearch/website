@@ -6,8 +6,9 @@
   <title>Ethics and disclosure | Horkos Research</title>
   <meta name="description" content="How Horkos Research handles security findings: private disclosure first, aggregate numbers only, and never using what we find.">
   <meta name="author" content="Horkos Research">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#17181A">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1320" media="(prefers-color-scheme: dark)">
   <!-- TODO(domain): add <link rel="canonical"> and og:url when horkosresearch.com is live. Current URL: https://horkosresearch.vercel.app/ethics -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Horkos Research">
@@ -23,15 +24,16 @@
   <meta name="twitter:image" content="https://horkosresearch.vercel.app/og.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="Horkos Research updates" href="/feed.xml">
-  <link rel="preload" href="/fonts/martian-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="topbar">
-    <div class="frame topbar-inner">
-      <a class="wordmark" href="/">Horkos Research</a>
+    <div class="wrap">
+      <a class="wordmark" href="/"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3.5" y="1.5" width="2.5" height="10"/><rect x="10" y="1.5" width="2.5" height="10"/><rect x="6" y="5.5" width="4" height="2"/><rect x="1" y="13" width="14" height="1.5"/></svg>Horkos Research</a>
       <nav aria-label="Main">
         <ul>
           <li><a href="/#research">Research</a></li>
@@ -44,63 +46,77 @@
   </header>
 
   <main id="main">
-    <section class="page-head" aria-labelledby="page-title">
-      <div class="frame">
-        <h1 id="page-title">Ethics and disclosure</h1>
-        <p class="page-lead">How we handle what we find, and how to report a problem to us.</p>
+    <article aria-labelledby="page-title">
+    <header class="article-head">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h1 class="title" id="page-title">Ethics and disclosure</h1>
+          <p class="lede">How we handle what we find, and how to report a problem to us.</p>
+        </div>
       </div>
-    </section>
+    </header>
 
-    <section class="block" aria-labelledby="findings">
-      <div class="frame">
-        <h2 id="findings">Handling findings</h2>
-        <ul class="list">
-          <li>We report findings privately to the affected maintainer or platform first.</li>
-          <li>We publish aggregate numbers, not target lists.</li>
-          <li>No findings have been published yet.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="never">
-      <div class="frame">
-        <h2 id="never">What we never do</h2>
-        <ul class="list">
-          <li>Use credentials we find.</li>
-          <li>Register hallucinated package names.</li>
-          <li>Load or run untrusted models or code.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="collection">
-      <div class="frame">
-        <h2 id="collection">Automated collection</h2>
-        <p class="prose">Our studies use automated tools that fetch public data on a schedule. <a href="/crawler">See what they fetch and how to opt out</a>.</p>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="report">
-      <div class="frame">
-        <h2 id="report">Report a problem to us</h2>
-        <div class="prose">
-          <p>If our research or tools affect you, or you&rsquo;ve found a security issue in them or in this website, tell us.</p>
-          <dl class="facts">
-            <div><dt>Email</dt><dd><a href="mailto:researchhorkos@gmail.com">researchhorkos@gmail.com</a></dd></div>
-            <div><dt>security.txt</dt><dd><a href="/.well-known/security.txt">/.well-known/security.txt</a></dd></div>
-          </dl>
+    <section class="article-sec" aria-labelledby="findings">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="findings"><span class="sec">&sect;1</span> Handling findings</h2>
+          <ul class="list">
+            <li>We report findings privately to the affected maintainer or platform first.</li>
+            <li>We publish aggregate numbers, not target lists.</li>
+            <li>No findings have been published yet.</li>
+          </ul>
         </div>
       </div>
     </section>
+
+    <section class="article-sec" aria-labelledby="never">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="never"><span class="sec">&sect;2</span> What we never do</h2>
+          <ul class="list">
+            <li>Use credentials we find.</li>
+            <li>Register hallucinated package names.</li>
+            <li>Load or run untrusted models or code.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="article-sec" aria-labelledby="collection">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="collection"><span class="sec">&sect;3</span> Automated collection</h2>
+          <p class="prose">Our studies use automated tools that fetch public data on a schedule. <a href="/crawler">See what they fetch and how to opt out</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="article-sec" aria-labelledby="report">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="report"><span class="sec">&sect;4</span> Report a problem to us</h2>
+          <div class="prose">
+            <p>If our research or tools affect you, or you&rsquo;ve found a security issue in them or in this website, tell us.</p>
+            <dl class="datasheet mt-3">
+              <div><dt>Email</dt><dd><a href="mailto:researchhorkos@gmail.com">researchhorkos@gmail.com</a></dd></div>
+              <div><dt>security.txt</dt><dd><a href="/.well-known/security.txt">/.well-known/security.txt</a></dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+    </article>
   </main>
 
   <footer class="footer">
-    <div class="frame footer-inner">
-      <p>&copy; 2026 Horkos Research. Horkos Research is an independent research lab.</p>
-      <ul>
+    <div class="wrap">
+      <p class="f-lab">&copy; 2026 Horkos Research, an independent research lab.<br>Last updated <time datetime="2026-12-01">2026-12-01</time></p>
+      <ul class="f-links">
+        <li><a href="/ethics">Ethics</a></li>
         <li><a href="/crawler">Crawler and opt-out</a></li>
         <li><a href="/.well-known/security.txt">security.txt</a></li>
         <li><a href="/feed.xml">RSS</a></li>
+        <li><a href="https://github.com/horkosresearch">GitHub</a></li>
       </ul>
     </div>
   </footer>

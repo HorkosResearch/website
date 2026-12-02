@@ -6,8 +6,9 @@
   <title>Horkos Research</title>
   <meta name="description" content="Independent research on AI agent and MCP security.">
   <meta name="author" content="Horkos Research">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#17181A">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1320" media="(prefers-color-scheme: dark)">
   <!-- TODO(domain): add <link rel="canonical"> and og:url when horkosresearch.com is live. Current URL: https://horkosresearch.vercel.app/ -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Horkos Research">
@@ -23,15 +24,17 @@
   <meta name="twitter:image" content="https://horkosresearch.vercel.app/og.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="Horkos Research updates" href="/feed.xml">
-  <link rel="preload" href="/fonts/martian-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/newsreader-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="topbar">
-    <div class="frame topbar-inner">
-      <a class="wordmark" href="/">Horkos Research</a>
+    <div class="wrap">
+      <a class="wordmark" href="/"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3.5" y="1.5" width="2.5" height="10"/><rect x="10" y="1.5" width="2.5" height="10"/><rect x="6" y="5.5" width="4" height="2"/><rect x="1" y="13" width="14" height="1.5"/></svg>Horkos Research</a>
       <nav aria-label="Main">
         <ul>
           <li><a href="/#research">Research</a></li>
@@ -45,84 +48,178 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="frame">
-        <div class="field" aria-hidden="true">
-          <div class="ruler"></div>
-          <div class="dots"></div>
-          <div class="dots dots-lit"></div>
-          <div class="beam"></div>
+      <div class="wrap grid">
+        <div class="main-col">
+          <h1 class="display" id="hero-title"><span class="line">Measuring whether AI systems</span> <span class="line">keep their word.</span></h1>
+          <p class="lede">Independent research on AI agent and <abbr title="Model Context Protocol">MCP</abbr> security.</p>
+          <p class="prose">We run long-term measurement studies: every week, automated pipelines record the state of an AI ecosystem, so we can see not just how many problems exist, but whether they get fixed.</p>
         </div>
+        <dl class="datasheet rail" aria-label="About Horkos Research">
+          <div><dt>Lab</dt><dd>Horkos Research</dd></div>
+          <div><dt>Est.</dt><dd>2026</dd></div>
+          <div><dt>Projects</dt><dd>5</dd></div>
+          <div><dt>Cadence</dt><dd>Weekly snapshots</dd></div>
+          <div><dt>Disclosure</dt><dd>Private first</dd></div>
+        </dl>
+      </div>
+    </section>
 
-        <h1 id="hero-title">Independent research on AI agent and <abbr title="Model Context Protocol">MCP</abbr> security.</h1>
+    <div class="ledger-band">
+      <div class="wrap">
+  <figure class="ledger">
+    <div class="scroller" tabindex="0" role="region" aria-label="Ledger of weekly observations">
+    <svg viewBox="0 -22 1040 122" role="img" aria-labelledby="lg-t lg-d">
+      <title id="lg-t">Ledger of weekly observations, MCP ecosystem study</title>
+      <desc id="lg-d">One mark per week since 8 September 2026, over the study's 52 weeks. Filled marks are weeks observed; a hollow mark is the missed snapshot of 12 October 2026; the highlighted mark is the current week; small marks are weeks still to come. It shows observation only, not findings.</desc>
+      <defs>
+        <rect id="lg-obs" class="obs" x="-1" y="34" width="2" height="36"/>
+        <rect id="lg-miss" class="miss" x="-1.5" y="34.5" width="3" height="35"/>
+        <rect id="lg-fut" class="fut" x="-0.5" y="66" width="1" height="4"/>
+        <g id="lg-now"><rect class="now" x="-1.5" y="22" width="3" height="48"/><text class="now-label" x="6" y="30">NOW</text></g>
+      </defs>
+      <line class="base" x1="0" y1="70" x2="1040" y2="70"/>
+      <line class="tick-m" x1="10" y1="70" x2="10" y2="80"/><text x="10" y="94">SEP 2026</text><line class="tick-m" x1="90" y1="70" x2="90" y2="80"/><text x="90" y="94">OCT</text><line class="tick-m" x1="170" y1="70" x2="170" y2="80"/><text x="170" y="94">NOV</text><line class="tick-m" x1="250" y1="70" x2="250" y2="80"/><text x="250" y="94">DEC</text><line class="tick-m" x1="350" y1="70" x2="350" y2="80"/><text x="350" y="94">JAN 2027</text><line class="tick-m" x1="430" y1="70" x2="430" y2="80"/><text x="430" y="94">FEB</text><line class="tick-m" x1="510" y1="70" x2="510" y2="80"/><text x="510" y="94">MAR</text><line class="tick-m" x1="610" y1="70" x2="610" y2="80"/><text x="610" y="94">APR</text><line class="tick-m" x1="690" y1="70" x2="690" y2="80"/><text x="690" y="94">MAY</text><line class="tick-m" x1="770" y1="70" x2="770" y2="80"/><text x="770" y="94">JUN</text><line class="tick-m" x1="870" y1="70" x2="870" y2="80"/><text x="870" y="94">JUL</text><line class="tick-m" x1="950" y1="70" x2="950" y2="80"/><text x="950" y="94">AUG</text>
+      <line class="tick-m" x1="90" y1="31" x2="90" y2="20"/><text x="86" y="16">MISSED SNAPSHOT</text>
+      <!-- WEEKLY UPDATE: change #lg-now to #lg-obs on the current week, and #lg-fut to #lg-now on the next line. Use #lg-miss for a missed snapshot. -->
+        <use href="#lg-obs" x="10"/><!-- 2026-09-08 -->
+        <use href="#lg-obs" x="30"/><!-- 2026-09-15 -->
+        <use href="#lg-obs" x="50"/><!-- 2026-09-22 -->
+        <use href="#lg-obs" x="70"/><!-- 2026-09-29 -->
+        <use href="#lg-miss" x="90"/><!-- 2026-10-06 -->
+        <use href="#lg-obs" x="110"/><!-- 2026-10-13 -->
+        <use href="#lg-obs" x="130"/><!-- 2026-10-20 -->
+        <use href="#lg-obs" x="150"/><!-- 2026-10-27 -->
+        <use href="#lg-obs" x="170"/><!-- 2026-11-03 -->
+        <use href="#lg-obs" x="190"/><!-- 2026-11-10 -->
+        <use href="#lg-obs" x="210"/><!-- 2026-11-17 -->
+        <use href="#lg-obs" x="230"/><!-- 2026-11-24 -->
+        <use href="#lg-now" x="250"/><!-- 2026-12-01 -->
+        <use href="#lg-fut" x="270"/><!-- 2026-12-08 -->
+        <use href="#lg-fut" x="290"/><!-- 2026-12-15 -->
+        <use href="#lg-fut" x="310"/><!-- 2026-12-22 -->
+        <use href="#lg-fut" x="330"/><!-- 2026-12-29 -->
+        <use href="#lg-fut" x="350"/><!-- 2027-01-05 -->
+        <use href="#lg-fut" x="370"/><!-- 2027-01-12 -->
+        <use href="#lg-fut" x="390"/><!-- 2027-01-19 -->
+        <use href="#lg-fut" x="410"/><!-- 2027-01-26 -->
+        <use href="#lg-fut" x="430"/><!-- 2027-02-02 -->
+        <use href="#lg-fut" x="450"/><!-- 2027-02-09 -->
+        <use href="#lg-fut" x="470"/><!-- 2027-02-16 -->
+        <use href="#lg-fut" x="490"/><!-- 2027-02-23 -->
+        <use href="#lg-fut" x="510"/><!-- 2027-03-02 -->
+        <use href="#lg-fut" x="530"/><!-- 2027-03-09 -->
+        <use href="#lg-fut" x="550"/><!-- 2027-03-16 -->
+        <use href="#lg-fut" x="570"/><!-- 2027-03-23 -->
+        <use href="#lg-fut" x="590"/><!-- 2027-03-30 -->
+        <use href="#lg-fut" x="610"/><!-- 2027-04-06 -->
+        <use href="#lg-fut" x="630"/><!-- 2027-04-13 -->
+        <use href="#lg-fut" x="650"/><!-- 2027-04-20 -->
+        <use href="#lg-fut" x="670"/><!-- 2027-04-27 -->
+        <use href="#lg-fut" x="690"/><!-- 2027-05-04 -->
+        <use href="#lg-fut" x="710"/><!-- 2027-05-11 -->
+        <use href="#lg-fut" x="730"/><!-- 2027-05-18 -->
+        <use href="#lg-fut" x="750"/><!-- 2027-05-25 -->
+        <use href="#lg-fut" x="770"/><!-- 2027-06-01 -->
+        <use href="#lg-fut" x="790"/><!-- 2027-06-08 -->
+        <use href="#lg-fut" x="810"/><!-- 2027-06-15 -->
+        <use href="#lg-fut" x="830"/><!-- 2027-06-22 -->
+        <use href="#lg-fut" x="850"/><!-- 2027-06-29 -->
+        <use href="#lg-fut" x="870"/><!-- 2027-07-06 -->
+        <use href="#lg-fut" x="890"/><!-- 2027-07-13 -->
+        <use href="#lg-fut" x="910"/><!-- 2027-07-20 -->
+        <use href="#lg-fut" x="930"/><!-- 2027-07-27 -->
+        <use href="#lg-fut" x="950"/><!-- 2027-08-03 -->
+        <use href="#lg-fut" x="970"/><!-- 2027-08-10 -->
+        <use href="#lg-fut" x="990"/><!-- 2027-08-17 -->
+        <use href="#lg-fut" x="1010"/><!-- 2027-08-24 -->
+        <use href="#lg-fut" x="1030"/><!-- 2027-08-31 -->
+    </svg>
+    </div>
+    <figcaption>Weeks observed, MCP ecosystem study</figcaption>
+  </figure>
+      </div>
+    </div>
 
-        <div class="row">
-          <p class="row-label">Mission</p>
-          <div class="row-body">
+    <section class="section" aria-labelledby="s01">
+      <div class="wrap">
+        <h2 class="label" id="s01"><span class="sec">&sect;01</span> Mission</h2>
+        <div class="grid">
+          <div class="main-col stack">
             <p class="mission">Horkos measures whether AI systems are as safe as their builders claim.</p>
-            <p class="note">Named after the Greek spirit of oaths: when Horkos says a system is safe, that statement holds.</p>
-          </div>
-        </div>
-
-        <div class="row">
-          <p class="row-label">Method</p>
-          <div class="row-body">
-            <p class="note">We run long-term measurement studies: every week, automated pipelines record the state of an AI ecosystem, so we can see not just how many problems exist, but whether they get fixed.</p>
+            <p class="pull">Named after the Greek spirit of oaths: when Horkos says a system is safe, that statement holds.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="block" id="research-section" aria-labelledby="research">
-      <div class="frame">
-        <h2 id="research">Research</h2>
-        <div class="pillars">
-          <section class="pillar" aria-labelledby="pillar-0">
-            <h3 id="pillar-0">The tools agents use</h3>
-            <ul>
-            <li>
-              <h4><a href="/research/mcp-ecosystem">MCP ecosystem security study</a></h4>
-              <p class="status"><span class="status-label">Status</span> <span class="led" aria-hidden="true"></span>Collecting data</p>
-              <p>Year-long study of security in the public MCP server ecosystem.</p>
-            </li>
-            <li>
-              <h4><a href="/research/slopsquatting-watch">Slopsquatting watch</a></h4>
-              <p class="status"><span class="status-label">Status</span> Built, launching soon</p>
-              <p>Weekly watch for AI-hallucinated package names being registered on PyPI and npm.</p>
-            </li>
-            <li>
-              <h4><a href="/research/agent-card-watch">Agent card watch</a></h4>
-              <p class="status"><span class="status-label">Status</span> Built, launching soon</p>
-              <p>Weekly study of the public files AI agents publish to describe themselves.</p>
-            </li>
-            </ul>
-          </section>
-          <section class="pillar" aria-labelledby="pillar-1">
-            <h3 id="pillar-1">How models behave under attack</h3>
-            <ul>
-            <li>
-              <h4><a href="/research/prompt-injection-benchmark">Prompt-injection benchmark</a></h4>
-              <p class="status"><span class="status-label">Status</span> In development</p>
-              <p>How often tool-using models follow instructions hidden in tool outputs.</p>
-            </li>
-            </ul>
-          </section>
-          <section class="pillar" aria-labelledby="pillar-2">
-            <h3 id="pillar-2">The models themselves</h3>
-            <ul>
-            <li>
-              <h4><a href="/research/model-supply-chain">AI model supply chain study</a></h4>
-              <p class="status"><span class="status-label">Status</span> In development</p>
-              <p>Long-term tracking of the safety of model files on public hubs.</p>
-            </li>
-            </ul>
-          </section>
-        </div>
+    <section class="section" aria-labelledby="s02">
+      <div class="wrap">
+        <h2 class="label" id="s02"><span class="sec">&sect;02</span> Method</h2>
+        <ol class="steps">
+          <li><h3 class="h3">Record</h3><p>Every week, automated pipelines record the state of an AI ecosystem.</p></li>
+          <li><h3 class="h3">Compare</h3><p>Week by week, the record shows not just how many problems exist, but whether they get fixed, and how fast.</p></li>
+          <li><h3 class="h3">Disclose</h3><p>Findings go privately to maintainers or platforms first. We publish aggregate numbers, never target lists.</p></li>
+        </ol>
       </div>
     </section>
 
-    <section class="block" aria-labelledby="principles">
-      <div class="frame">
-        <h2 id="principles">Principles</h2>
+    <section class="section" aria-labelledby="research">
+      <div class="wrap">
+        <h2 class="label" id="research"><span class="sec">&sect;03</span> Research</h2>
+        <table class="telemetry">
+          <caption class="vh">Research projects, with status, cadence and start date</caption>
+          <thead><tr><th scope="col">&sect;</th><th scope="col">Project</th><th scope="col">Status</th><th scope="col">Cadence</th><th scope="col">Since</th></tr></thead>
+        <tbody>
+          <tr class="group"><th colspan="5" scope="rowgroup" id="g0">The tools agents use</th></tr>
+          <tr>
+            <td><span class="shift">&sect;3.1</span></td>
+            <td class="t-name"><span class="shift"><a href="/research/mcp-ecosystem">MCP ecosystem security study</a><span class="t-desc">Year-long study of security in the public MCP server ecosystem.</span></span></td>
+            <td data-label="Status"><span class="shift"><span class="status is-live"><span class="sym"><svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg></span>Collecting data</span></span></td>
+            <td class="t-mono" data-label="Cadence"><span class="shift">Weekly</span></td>
+            <td class="t-mono" data-label="Since"><span class="shift"><time datetime="2026-09">2026-09</time></span></td>
+          </tr>
+          <tr>
+            <td><span class="shift">&sect;3.2</span></td>
+            <td class="t-name"><span class="shift"><a href="/research/slopsquatting-watch">Slopsquatting watch</a><span class="t-desc">Weekly watch for AI-hallucinated package names being registered on PyPI and npm.</span></span></td>
+            <td data-label="Status"><span class="shift"><span class="status"><span class="sym"><svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true" focusable="false"><path d="M5 .8 9.2 5 5 9.2.8 5z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span>Built, launching soon</span></span></td>
+            <td class="t-mono" data-label="Cadence"><span class="shift">Weekly</span></td>
+            <td class="t-mono" data-label="Since"><span class="shift"><span class="missing" aria-hidden="true">&mdash;</span><span class="vh">Not started</span></span></td>
+          </tr>
+          <tr>
+            <td><span class="shift">&sect;3.3</span></td>
+            <td class="t-name"><span class="shift"><a href="/research/agent-card-watch">Agent card watch</a><span class="t-desc">Weekly study of the public files AI agents publish to describe themselves.</span></span></td>
+            <td data-label="Status"><span class="shift"><span class="status"><span class="sym"><svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true" focusable="false"><path d="M5 .8 9.2 5 5 9.2.8 5z" fill="none" stroke="currentColor" stroke-width="1.3"/></svg></span>Built, launching soon</span></span></td>
+            <td class="t-mono" data-label="Cadence"><span class="shift">Weekly</span></td>
+            <td class="t-mono" data-label="Since"><span class="shift"><span class="missing" aria-hidden="true">&mdash;</span><span class="vh">Not started</span></span></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr class="group"><th colspan="5" scope="rowgroup" id="g1">How models behave under attack</th></tr>
+          <tr>
+            <td><span class="shift">&sect;3.4</span></td>
+            <td class="t-name"><span class="shift"><a href="/research/prompt-injection-benchmark">Prompt-injection benchmark</a><span class="t-desc">How often tool-using models follow instructions hidden in tool outputs.</span></span></td>
+            <td data-label="Status"><span class="shift"><span class="status"><span class="sym"><svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="4" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 1a4 4 0 0 1 0 8z" fill="currentColor"/></svg></span>In development</span></span></td>
+            <td class="t-mono" data-label="Cadence"><span class="shift"><span class="missing" aria-hidden="true">&mdash;</span><span class="vh">Not set</span></span></td>
+            <td class="t-mono" data-label="Since"><span class="shift"><span class="missing" aria-hidden="true">&mdash;</span><span class="vh">Not started</span></span></td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr class="group"><th colspan="5" scope="rowgroup" id="g2">The models themselves</th></tr>
+          <tr>
+            <td><span class="shift">&sect;3.5</span></td>
+            <td class="t-name"><span class="shift"><a href="/research/model-supply-chain">AI model supply chain study</a><span class="t-desc">Long-term tracking of the safety of model files on public hubs.</span></span></td>
+            <td data-label="Status"><span class="shift"><span class="status"><span class="sym"><svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="4" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M5 1a4 4 0 0 1 0 8z" fill="currentColor"/></svg></span>In development</span></span></td>
+            <td class="t-mono" data-label="Cadence"><span class="shift"><span class="missing" aria-hidden="true">&mdash;</span><span class="vh">Not set</span></span></td>
+            <td class="t-mono" data-label="Since"><span class="shift"><span class="missing" aria-hidden="true">&mdash;</span><span class="vh">Not started</span></span></td>
+          </tr>
+        </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="s04">
+      <div class="wrap">
+        <h2 class="label" id="s04"><span class="sec">&sect;04</span> Principles</h2>
         <ul class="principles">
           <li><strong>Findings never change based on who pays.</strong><span>Who funds the work has no say in what the results are or how they are reported.</span></li>
           <li><strong>Evidence over claims.</strong><span>A system is judged by what can be measured, not by what its builders say about it.</span></li>
@@ -133,27 +230,34 @@
       </div>
     </section>
 
-    <section class="block" aria-labelledby="contact">
-      <div class="frame">
-        <h2 id="contact">Contact</h2>
-        <p class="spec-lead">For questions about the research, or to report a security issue.</p>
-        <dl class="facts facts-large">
-          <div><dt>Email</dt><dd><a href="mailto:researchhorkos@gmail.com">researchhorkos@gmail.com</a></dd></div>
-          <div><dt>GitHub</dt><dd><a href="https://github.com/horkosresearch">github.com/horkosresearch</a></dd></div>
-          <div><dt>Security</dt><dd><a href="/.well-known/security.txt">security.txt</a></dd></div>
-          <div><dt>Ethics</dt><dd><a href="/ethics">Ethics and disclosure</a></dd></div>
-        </dl>
+    <section class="section" aria-labelledby="contact">
+      <div class="wrap">
+        <h2 class="label" id="contact"><span class="sec">&sect;05</span> Contact</h2>
+        <div class="grid">
+          <div class="main-col">
+            <p class="lede">For questions about the research, or to report a security issue.</p>
+            <p class="mt-3"><a class="contact-email" href="mailto:researchhorkos@gmail.com">researchhorkos@gmail.com</a></p>
+          </div>
+          <dl class="datasheet rail">
+            <div><dt>GitHub</dt><dd><a href="https://github.com/horkosresearch">horkosresearch</a></dd></div>
+            <div><dt>Security</dt><dd><a href="/.well-known/security.txt">security.txt</a></dd></div>
+            <div><dt>Ethics</dt><dd><a href="/ethics">Disclosure policy</a></dd></div>
+            <div><dt>Crawlers</dt><dd><a href="/crawler">Opt out</a></dd></div>
+          </dl>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="frame footer-inner">
-      <p>&copy; 2026 Horkos Research. Horkos Research is an independent research lab.</p>
-      <ul>
+    <div class="wrap">
+      <p class="f-lab">&copy; 2026 Horkos Research, an independent research lab.<br>Last updated <time datetime="2026-12-01">2026-12-01</time></p>
+      <ul class="f-links">
+        <li><a href="/ethics">Ethics</a></li>
         <li><a href="/crawler">Crawler and opt-out</a></li>
         <li><a href="/.well-known/security.txt">security.txt</a></li>
         <li><a href="/feed.xml">RSS</a></li>
+        <li><a href="https://github.com/horkosresearch">GitHub</a></li>
       </ul>
     </div>
   </footer>

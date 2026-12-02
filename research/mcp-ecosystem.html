@@ -6,8 +6,9 @@
   <title>MCP ecosystem security study | Horkos Research</title>
   <meta name="description" content="A year-long longitudinal study of security in the public MCP server ecosystem: leaked credentials, how fast they get fixed, and whether disclosure helps.">
   <meta name="author" content="Horkos Research">
-  <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#17181A">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F7F5F0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E1320" media="(prefers-color-scheme: dark)">
   <!-- TODO(domain): add <link rel="canonical"> and og:url when horkosresearch.com is live. Current URL: https://horkosresearch.vercel.app/research/mcp-ecosystem -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Horkos Research">
@@ -23,15 +24,16 @@
   <meta name="twitter:image" content="https://horkosresearch.vercel.app/og.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" title="Horkos Research updates" href="/feed.xml">
-  <link rel="preload" href="/fonts/martian-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="topbar">
-    <div class="frame topbar-inner">
-      <a class="wordmark" href="/">Horkos Research</a>
+    <div class="wrap">
+      <a class="wordmark" href="/"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><rect x="3.5" y="1.5" width="2.5" height="10"/><rect x="10" y="1.5" width="2.5" height="10"/><rect x="6" y="5.5" width="4" height="2"/><rect x="1" y="13" width="14" height="1.5"/></svg>Horkos Research</a>
       <nav aria-label="Main">
         <ul>
           <li><a href="/#research" aria-current="page">Research</a></li>
@@ -44,90 +46,182 @@
   </header>
 
   <main id="main">
-    <section class="page-head" aria-labelledby="page-title">
-      <div class="frame">
-        <p class="crumbs"><a href="/#research">Research</a> <span aria-hidden="true">/</span> The tools agents use</p>
-        <h1 id="page-title">MCP ecosystem security study</h1>
-        <p class="page-lead">Year-long study of security in the public MCP server ecosystem.</p>
-        <dl class="facts">
-          <div><dt>Status</dt><dd><span class="led" aria-hidden="true"></span>Collecting data</dd></div>
-          <div><dt>Research area</dt><dd>The tools agents use</dd></div>
-          <div><dt>Collecting since</dt><dd>September 2026</dd></div>
-          <div><dt>Findings</dt><dd>2027</dd></div>
-          <div><dt>Last updated</dt><dd><time datetime="2026-12-01">2026-12-01</time></dd></div>
+    <article aria-labelledby="page-title">
+    <header class="article-head">
+      <div class="wrap grid">
+        <div class="main-col">
+          <p class="crumbs"><a href="/#research">Research</a> / The tools agents use / &sect;3.1</p>
+          <h1 class="title" id="page-title">MCP ecosystem security study</h1>
+          <p class="lede">Year-long study of security in the public MCP server ecosystem.</p>
+          <section class="abstract" aria-labelledby="abs">
+            <h2 class="label" id="abs">Abstract</h2>
+            <p>A year-long longitudinal study of security in the public MCP server ecosystem. Every week, an automated pipeline snapshots every server in the official MCP Registry. Data collection has been under way since September 2026; findings are due in 2027, after responsible disclosure. No findings have been published yet.</p>
+          </section>
+        </div>
+        <dl class="datasheet rail" aria-label="Project metadata">
+          <div><dt>Status</dt><dd><span class="status is-live"><span class="sym"><svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="4" fill="currentColor"/></svg></span>Collecting data</span></dd></div>
+          <div><dt>Area</dt><dd>The tools agents use</dd></div>
+          <div><dt>Cadence</dt><dd>Weekly</dd></div>
+          <div><dt>Since</dt><dd><time datetime="2026-09-08">2026-09-08</time></dd></div>
+          <div><dt>Code</dt><dd>Not public yet</dd></div>
+          <div><dt>Updated</dt><dd><time datetime="2026-12-01">2026-12-01</time></dd></div>
         </dl>
       </div>
-    </section>
+    </header>
 
-    <section class="block" aria-labelledby="measures">
-      <div class="frame">
-        <h2 id="measures">What it measures</h2>
-        <ul class="list">
-          <li>Leaked credentials in server source code.</li>
-          <li>Whether they get fixed, and how fast.</li>
-          <li>Whether disclosure helps.</li>
-          <li><em>Being added:</em> whether servers publish a way to report security problems (a SECURITY.md file or a security contact).</li>
-          <li><em>Being added:</em> repo-jacking exposure. These are registry entries that point at GitHub accounts that no longer exist, which someone else could re-register and use to serve their own code.</li>
-        </ul>
+    <div class="ledger-band">
+      <div class="wrap">
+  <figure class="ledger">
+    <div class="scroller" tabindex="0" role="region" aria-label="Ledger of weekly observations">
+    <svg viewBox="0 -22 1040 122" role="img" aria-labelledby="lg-t lg-d">
+      <title id="lg-t">Ledger of weekly observations, MCP ecosystem study</title>
+      <desc id="lg-d">One mark per week since 8 September 2026, over the study's 52 weeks. Filled marks are weeks observed; a hollow mark is the missed snapshot of 12 October 2026; the highlighted mark is the current week; small marks are weeks still to come. It shows observation only, not findings.</desc>
+      <defs>
+        <rect id="lg-obs" class="obs" x="-1" y="34" width="2" height="36"/>
+        <rect id="lg-miss" class="miss" x="-1.5" y="34.5" width="3" height="35"/>
+        <rect id="lg-fut" class="fut" x="-0.5" y="66" width="1" height="4"/>
+        <g id="lg-now"><rect class="now" x="-1.5" y="22" width="3" height="48"/><text class="now-label" x="6" y="30">NOW</text></g>
+      </defs>
+      <line class="base" x1="0" y1="70" x2="1040" y2="70"/>
+      <line class="tick-m" x1="10" y1="70" x2="10" y2="80"/><text x="10" y="94">SEP 2026</text><line class="tick-m" x1="90" y1="70" x2="90" y2="80"/><text x="90" y="94">OCT</text><line class="tick-m" x1="170" y1="70" x2="170" y2="80"/><text x="170" y="94">NOV</text><line class="tick-m" x1="250" y1="70" x2="250" y2="80"/><text x="250" y="94">DEC</text><line class="tick-m" x1="350" y1="70" x2="350" y2="80"/><text x="350" y="94">JAN 2027</text><line class="tick-m" x1="430" y1="70" x2="430" y2="80"/><text x="430" y="94">FEB</text><line class="tick-m" x1="510" y1="70" x2="510" y2="80"/><text x="510" y="94">MAR</text><line class="tick-m" x1="610" y1="70" x2="610" y2="80"/><text x="610" y="94">APR</text><line class="tick-m" x1="690" y1="70" x2="690" y2="80"/><text x="690" y="94">MAY</text><line class="tick-m" x1="770" y1="70" x2="770" y2="80"/><text x="770" y="94">JUN</text><line class="tick-m" x1="870" y1="70" x2="870" y2="80"/><text x="870" y="94">JUL</text><line class="tick-m" x1="950" y1="70" x2="950" y2="80"/><text x="950" y="94">AUG</text>
+      <line class="tick-m" x1="90" y1="31" x2="90" y2="20"/><text x="86" y="16">MISSED SNAPSHOT</text>
+      <!-- WEEKLY UPDATE: change #lg-now to #lg-obs on the current week, and #lg-fut to #lg-now on the next line. Use #lg-miss for a missed snapshot. -->
+        <use href="#lg-obs" x="10"/><!-- 2026-09-08 -->
+        <use href="#lg-obs" x="30"/><!-- 2026-09-15 -->
+        <use href="#lg-obs" x="50"/><!-- 2026-09-22 -->
+        <use href="#lg-obs" x="70"/><!-- 2026-09-29 -->
+        <use href="#lg-miss" x="90"/><!-- 2026-10-06 -->
+        <use href="#lg-obs" x="110"/><!-- 2026-10-13 -->
+        <use href="#lg-obs" x="130"/><!-- 2026-10-20 -->
+        <use href="#lg-obs" x="150"/><!-- 2026-10-27 -->
+        <use href="#lg-obs" x="170"/><!-- 2026-11-03 -->
+        <use href="#lg-obs" x="190"/><!-- 2026-11-10 -->
+        <use href="#lg-obs" x="210"/><!-- 2026-11-17 -->
+        <use href="#lg-obs" x="230"/><!-- 2026-11-24 -->
+        <use href="#lg-now" x="250"/><!-- 2026-12-01 -->
+        <use href="#lg-fut" x="270"/><!-- 2026-12-08 -->
+        <use href="#lg-fut" x="290"/><!-- 2026-12-15 -->
+        <use href="#lg-fut" x="310"/><!-- 2026-12-22 -->
+        <use href="#lg-fut" x="330"/><!-- 2026-12-29 -->
+        <use href="#lg-fut" x="350"/><!-- 2027-01-05 -->
+        <use href="#lg-fut" x="370"/><!-- 2027-01-12 -->
+        <use href="#lg-fut" x="390"/><!-- 2027-01-19 -->
+        <use href="#lg-fut" x="410"/><!-- 2027-01-26 -->
+        <use href="#lg-fut" x="430"/><!-- 2027-02-02 -->
+        <use href="#lg-fut" x="450"/><!-- 2027-02-09 -->
+        <use href="#lg-fut" x="470"/><!-- 2027-02-16 -->
+        <use href="#lg-fut" x="490"/><!-- 2027-02-23 -->
+        <use href="#lg-fut" x="510"/><!-- 2027-03-02 -->
+        <use href="#lg-fut" x="530"/><!-- 2027-03-09 -->
+        <use href="#lg-fut" x="550"/><!-- 2027-03-16 -->
+        <use href="#lg-fut" x="570"/><!-- 2027-03-23 -->
+        <use href="#lg-fut" x="590"/><!-- 2027-03-30 -->
+        <use href="#lg-fut" x="610"/><!-- 2027-04-06 -->
+        <use href="#lg-fut" x="630"/><!-- 2027-04-13 -->
+        <use href="#lg-fut" x="650"/><!-- 2027-04-20 -->
+        <use href="#lg-fut" x="670"/><!-- 2027-04-27 -->
+        <use href="#lg-fut" x="690"/><!-- 2027-05-04 -->
+        <use href="#lg-fut" x="710"/><!-- 2027-05-11 -->
+        <use href="#lg-fut" x="730"/><!-- 2027-05-18 -->
+        <use href="#lg-fut" x="750"/><!-- 2027-05-25 -->
+        <use href="#lg-fut" x="770"/><!-- 2027-06-01 -->
+        <use href="#lg-fut" x="790"/><!-- 2027-06-08 -->
+        <use href="#lg-fut" x="810"/><!-- 2027-06-15 -->
+        <use href="#lg-fut" x="830"/><!-- 2027-06-22 -->
+        <use href="#lg-fut" x="850"/><!-- 2027-06-29 -->
+        <use href="#lg-fut" x="870"/><!-- 2027-07-06 -->
+        <use href="#lg-fut" x="890"/><!-- 2027-07-13 -->
+        <use href="#lg-fut" x="910"/><!-- 2027-07-20 -->
+        <use href="#lg-fut" x="930"/><!-- 2027-07-27 -->
+        <use href="#lg-fut" x="950"/><!-- 2027-08-03 -->
+        <use href="#lg-fut" x="970"/><!-- 2027-08-10 -->
+        <use href="#lg-fut" x="990"/><!-- 2027-08-17 -->
+        <use href="#lg-fut" x="1010"/><!-- 2027-08-24 -->
+        <use href="#lg-fut" x="1030"/><!-- 2027-08-31 -->
+    </svg>
+    </div>
+    <figcaption>Weeks observed, MCP ecosystem study</figcaption>
+  </figure>
       </div>
-    </section>
+    </div>
 
-    <section class="block" aria-labelledby="why">
-      <div class="frame">
-        <h2 id="why">Why it matters</h2>
-        <p class="prose">A single snapshot shows how many problems exist. Only repeated measurement shows whether they get fixed, and whether reporting them makes a difference.</p>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="method">
-      <div class="frame">
-        <h2 id="method">Method</h2>
-        <p class="prose">Every week, an automated pipeline snapshots every server in the official MCP Registry and records the measurements above. The study runs for a year.</p>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="ethics">
-      <div class="frame">
-        <h2 id="ethics">Ethics</h2>
-        <div class="prose">
-          <p>Credentials we find are never used. Findings go privately to maintainers first, and we publish aggregate numbers, never a list of affected servers.</p>
-          <p><a href="/ethics">Read our ethics and disclosure policy</a></p>
+    <section class="article-sec" aria-labelledby="measures">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="measures"><span class="sec">&sect;1</span> What it measures</h2>
+          <ul class="list">
+            <li>Leaked credentials in server source code.</li>
+            <li>Whether they get fixed, and how fast.</li>
+            <li>Whether disclosure helps.</li>
+            <li><em>Being added:</em> whether servers publish a way to report security problems (a SECURITY.md file or a security contact).</li>
+            <li><em>Being added:</em> repo-jacking exposure. These are registry entries that point at GitHub accounts that no longer exist, which someone else could re-register and use to serve their own code.</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="block" aria-labelledby="status">
-      <div class="frame">
-        <h2 id="status">Status</h2>
-        <p class="prose">Data collection has been under way since September 2026. No findings have been published yet; they are due in 2027, after responsible disclosure.</p>
-      </div>
-    </section>
-
-    <section class="block" aria-labelledby="code">
-      <div class="frame">
-        <h2 id="code">Code and data</h2>
-        <div class="prose">
-        <p>The repository is not public yet.</p>
-          <p>Code and data licences are listed in each repository.</p>
+    <section class="article-sec" aria-labelledby="why">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="why"><span class="sec">&sect;2</span> Why it matters</h2>
+          <p class="prose">A single snapshot shows how many problems exist. Only repeated measurement shows whether they get fixed, and whether reporting them makes a difference.</p>
         </div>
       </div>
     </section>
 
-    <section class="block" aria-labelledby="cite">
-      <div class="frame">
-        <h2 id="cite">How to cite</h2>
-        <pre class="cite">Horkos Research (2026). MCP ecosystem security study. https://horkosresearch.vercel.app/research/mcp-ecosystem</pre>
+    <section class="article-sec" aria-labelledby="method">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="method"><span class="sec">&sect;3</span> Method</h2>
+          <p class="prose">Every week, an automated pipeline snapshots every server in the official MCP Registry and records the measurements above. The study runs for a year.</p>
+        </div>
       </div>
     </section>
+
+    <section class="article-sec" aria-labelledby="ethics">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="ethics"><span class="sec">&sect;4</span> Ethics</h2>
+          <div class="prose">
+            <p>Credentials we find are never used. Findings go privately to maintainers first, and we publish aggregate numbers, never a list of affected servers.</p>
+            <p><a href="/ethics">Read our ethics and disclosure policy</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="article-sec" aria-labelledby="code">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="code"><span class="sec">&sect;5</span> Code and data</h2>
+          <div class="prose">
+            <p>The repository is not public yet.</p>
+            <p>Code and data licences are listed in each repository.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="article-sec" aria-labelledby="cite">
+      <div class="wrap grid">
+        <div class="main-col">
+          <h2 class="label" id="cite"><span class="sec">&sect;6</span> How to cite</h2>
+          <pre class="cite">Horkos Research (2026). MCP ecosystem security study. https://horkosresearch.vercel.app/research/mcp-ecosystem</pre>
+        </div>
+      </div>
+    </section>
+    </article>
   </main>
 
   <footer class="footer">
-    <div class="frame footer-inner">
-      <p>&copy; 2026 Horkos Research. Horkos Research is an independent research lab.</p>
-      <ul>
+    <div class="wrap">
+      <p class="f-lab">&copy; 2026 Horkos Research, an independent research lab.<br>Last updated <time datetime="2026-12-01">2026-12-01</time></p>
+      <ul class="f-links">
+        <li><a href="/ethics">Ethics</a></li>
         <li><a href="/crawler">Crawler and opt-out</a></li>
         <li><a href="/.well-known/security.txt">security.txt</a></li>
         <li><a href="/feed.xml">RSS</a></li>
+        <li><a href="https://github.com/horkosresearch">GitHub</a></li>
       </ul>
     </div>
   </footer>
